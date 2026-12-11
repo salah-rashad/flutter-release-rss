@@ -1,4 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Flutter releases for windows</title><link>https://docs.flutter.dev/release/release-notes</link><description></description><lastBuildDate>2026-12-10T12:37:55.514Z</lastBuildDate><item><description>*Flutter `v3.50.2` has been released*
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Flutter releases for windows</title><link>https://docs.flutter.dev/release/release-notes</link><description></description><lastBuildDate>2026-12-11T13:19:37.305Z</lastBuildDate><item><description>*Flutter `v3.50.3` has been released*
+
+```Channel: 	stable
+Hash:		493b58a7f990b9f69491a0116208c713946ece77
+Dart SDK:	3.14.3
+Date:		2026-12-10T23:39:32.238176Z```</description><pubDate>2026-12-10T23:39:32.238176Z</pubDate></item><item><description>*Flutter `v3.50.2` has been released*
 
 ```Channel: 	stable
 Hash:		7ba05ddf9b7af365a5d690bd7c42718d74a17a75
