@@ -1,4 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Flutter releases for macos</title><link>https://docs.flutter.dev/release/release-notes</link><description></description><lastBuildDate>2026-12-21T03:42:12.112Z</lastBuildDate><item><description>*Flutter `v3.50.3` has been released*
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Flutter releases for macos</title><link>https://docs.flutter.dev/release/release-notes</link><description></description><lastBuildDate>2026-12-22T05:15:23.279Z</lastBuildDate><item><description>*Flutter `v3.50.4` has been released*
+
+```Channel: 	stable
+Hash:		fd84ba6db81a704a5cc59ea539c3ecc244c930b3
+Dart SDK:	3.14.4
+Date:		2026-12-21T22:03:50.646180Z```</description><pubDate>2026-12-21T22:03:50.646180Z</pubDate></item><item><description>*Flutter `v3.50.3` has been released*
 
 ```Channel: 	stable
 Hash:		493b58a7f990b9f69491a0116208c713946ece77
